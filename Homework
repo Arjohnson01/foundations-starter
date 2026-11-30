@@ -5,53 +5,55 @@
 # Homework Draft: Homework Grade Analyzer
 
 ## Learning Outcomes
-By completing this assignment, students will be able to:
+#By completing this assignment, students will be able to:
 
-1. Write and trace for loops to process values in a list.
-2. Write and trace while loops to analyze data stored in a list.
+#1. Write and trace for loops to process values in a list.
+#2. Write and trace while loops to analyze data stored in a list.
 
 ## Student Instructions
 
-A teacher wants a quick way to analyze homework grades for a student.
+#A teacher wants a quick way to analyze homework grades for a student.
 
-You are given a list of homework scores. Write code that uses loops to answer questions about the grades.
+#You are given a list of homework scores. Write code that uses loops to answer questions about the grades.
 
-```python
+
 homework_scores = [82, 91, 67, 88, 73, 95, 61]
-```
 
-Complete the following tasks:
+
+#Complete the following tasks:
 
 ### Task 1: Calculate the Average Score
-Use a loop to add all of the scores together and display the average.
+#Use a loop to add all of the scores together and display the average.
 
-Expected Output Example:
+#Expected Output Example:
 
-Average Score: 79.57
+#Average Score: 79.57
 
 ### Task 2: Find the Highest Score
-Use a loop to determine the highest score in the list.
+#Use a loop to determine the highest score in the list.
 
-Expected Output Example:
+#Expected Output Example:
 
-Highest Score: 95
+#Highest Score: 95
 
 ### Task 3: Count Passing Scores
-Use a loop to count how many scores are above 70.
+#Use a loop to count how many scores are above 70.
 
-Expected Output Example:
+#Expected Output Example:
 
-Passing Scores: 5
+#Passing Scores: 5
 
-### Starter Code
 
-```python
+
+
 homework_scores = [82, 91, 67, 88, 73, 95, 61]
+#Task 1 code goes here:
 
-# Task 1
+#Task 2 code goes here:
+
+#Task 3 code goes here:
 
 
-# Task 2
 
 
 # Task 3
