@@ -47,11 +47,16 @@ homework_scores = [82, 91, 67, 88, 73, 95, 61]
 
 
 homework_scores = [82, 91, 67, 88, 73, 95, 61]
+
+def main():
 #Task 1 code goes here:
 
 #Task 2 code goes here:
 
 #Task 3 code goes here:
+
+if __name__ == "__main__":
+    main()
 
 
 
